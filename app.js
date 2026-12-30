@@ -1,7 +1,7 @@
 // KLUCZE RM: szafka z numerami haczyków, wydanie i zwrot kluczy, historia, piątkowa kontrola
 // Dane w bazie Zadań RM (Supabase, to samo logowanie). Bez config.js albo z ?proba: tryb próbny w tej przeglądarce.
 // Klucz po terminie: baza sama tworzy zadanie w Zadaniach RM (setup.sql, prywatne.klucze_po_terminie).
-const WERSJA = 'v4';
+const WERSJA = 'v5';
 
 const PO_CO = ['Prezentacja', 'Sesja zdjęć', 'Fachowiec, ekipa', 'Właściciel', 'Liczniki, odczyt'];
 const PO_CO_BIURO = ['Otwieram biuro', 'Zamykam biuro', 'Poczta', 'Sprzątanie', 'Fachowiec, ekipa'];
